@@ -186,26 +186,76 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
 <style>
 .planner select{width:100%;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem;padding:.4rem .5rem;min-height:40px}
 .smart-letter{font-family:var(--f-head);font-weight:700;font-size:1.3rem;color:var(--gold-ink)}
+.hero.art .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:2rem;align-items:center}
+.hero.art .hero-art{width:100%;max-width:460px;justify-self:end;display:block;filter:drop-shadow(0 10px 24px rgba(0,0,0,.25))}
+@media (max-width:760px){.hero.art .wrap{grid-template-columns:1fr}.hero.art .hero-art{justify-self:center;max-width:340px}}
+.sec-icon{width:44px;height:44px;border-radius:50%;background:var(--surface);border:1.5px solid var(--line);display:grid;place-items:center;flex:none;align-self:center}
+.sec-icon svg{width:30px;height:30px}
+.vembed{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#24413C;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.vembed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vfallback{font-size:.85rem;color:var(--muted);margin-top:.5rem}
 .callout{border-left:4px solid var(--sage);background:var(--surface);border-radius:0 12px 12px 0;padding:.9rem 1.1rem;max-width:70ch}
 </style>
 
-<header class="hero">
-  <div class="wrap">
+<header class="hero art">
+  <div class="wrap"><div>
     <div class="eyebrow">Maeva i Kahuku · 7th Grade Study Skills &amp; Personal Development · Week 2</div>
     <h1>Find My Why, Track My Try</h1>
     <p class="sub">Why do you go all-in on some things and avoid others? Discover what really drives you, then learn to check in on yourself before you fall off track.</p>
     <p class="tag">Belong. Reflect. Grow.</p>
-  </div>
-  <svg class="sun" viewBox="0 0 300 220" aria-hidden="true">
-  <circle cx="170" cy="150" r="70" fill="#D6A233"/>
-  <g stroke="#D6A233" stroke-width="5" stroke-linecap="round">
-    <line x1="170" y1="50" x2="170" y2="66"/><line x1="96" y1="80" x2="108" y2="92"/><line x1="244" y1="80" x2="232" y2="92"/><line x1="70" y1="150" x2="86" y2="150"/><line x1="270" y1="150" x2="254" y2="150"/>
+  </div><svg class="hero-art" viewBox="0 0 480 380" role="img" aria-label="Illustration: a student hikes a winding trail up a green Hawaiian ridge toward a gold flag at sunrise, with a motivation meter showing a heart and a star">
+<defs>
+  <clipPath id="hc"><rect x="0" y="0" width="480" height="380" rx="28"/></clipPath>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA0BC"/><stop offset=".65" stop-color="#C3DAD3"/><stop offset="1" stop-color="#F3ECDD"/></linearGradient>
+</defs>
+<g clip-path="url(#hc)">
+  <rect width="480" height="380" fill="url(#sky)"/>
+  <circle cx="330" cy="150" r="64" fill="#D6A233" opacity=".95"/>
+  <circle cx="330" cy="150" r="88" fill="#D6A233" opacity=".18"/>
+  <path d="M60 70 q14-12 28 0 q12-8 22 2 q-25 6-50-2z" fill="#F3ECDD" opacity=".8"/>
+  <path d="M390 60 q12-10 24 0 q10-7 19 2 q-22 5-43-2z" fill="#F3ECDD" opacity=".8"/>
+  <!-- back ridge with Ko'olau-style fluting -->
+  <path d="M0 230 L40 190 L70 205 L110 150 L150 185 L190 120 L230 170 L270 140 L310 180 L350 130 L400 175 L440 150 L480 185 L480 380 L0 380Z" fill="#5E6E45"/>
+  <g stroke="#4C5A38" stroke-width="3" opacity=".7"><path d="M110 150 L100 230"/><path d="M190 120 L176 230"/><path d="M190 120 L205 230"/><path d="M350 130 L338 230"/><path d="M350 130 L366 230"/><path d="M270 140 L262 230"/></g>
+  <!-- front ridge -->
+  <path d="M0 270 C60 250 90 215 150 205 C210 195 250 120 300 100 C330 90 350 110 370 140 C400 185 440 215 480 225 L480 380 L0 380Z" fill="#94A377"/>
+  <!-- trail -->
+  <path d="M40 360 C110 345 120 300 175 285 C235 268 230 230 262 200 C282 180 292 140 300 108" stroke="#F3ECDD" stroke-width="7" fill="none" stroke-dasharray="3 12" stroke-linecap="round"/>
+  <!-- flag at peak -->
+  <line x1="300" y1="104" x2="300" y2="56" stroke="#24413C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M302 58 L338 68 L302 80Z" fill="#D6A233" stroke="#24413C" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- ocean -->
+  <path d="M0 320 Q40 308 80 320 T160 320 T240 320 T320 320 T400 320 T480 320 L480 380 L0 380Z" fill="#C3DAD3"/>
+  <path d="M0 342 Q40 332 80 342 T160 342 T240 342 T320 342 T400 342 T480 342 L480 380 L0 380Z" fill="#7FA0BC" opacity=".55"/>
+  <!-- hiker with backpack -->
+  <g transform="translate(206 214)">
+    <ellipse cx="0" cy="62" rx="20" ry="5" fill="#24413C" opacity=".25"/>
+    <path d="M-6 30 L-14 58" stroke="#24413C" stroke-width="7" stroke-linecap="round"/>
+    <path d="M6 30 L16 56" stroke="#24413C" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-16" y="-2" width="16" height="26" rx="6" fill="#DCB98F" stroke="#24413C" stroke-width="2.5"/>
+    <path d="M-8 0 C-8 -6 12 -6 12 0 L14 34 L-8 34Z" fill="#F3ECDD" stroke="#24413C" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M10 6 L26 -6" stroke="#24413C" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="3" cy="-16" r="12" fill="#B9835A" stroke="#24413C" stroke-width="2.5"/>
+    <path d="M-9 -20 C-6 -32 12 -32 15 -19 C8 -24 -2 -24 -9 -20Z" fill="#24413C"/>
   </g>
-  <path d="M0 170 L70 120 L120 155 L180 105 L240 150 L300 125 L300 220 L0 220Z" fill="#94A377"/>
-  <path d="M40 210 C90 200 110 175 150 172 S 210 150 236 128" stroke="#F3ECDD" stroke-width="5" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
-  <path d="M236 128 l0 -26 l18 7 l-18 7" fill="#F3ECDD"/>
-  <path d="M0 195 Q40 182 80 195 T160 195 T240 195 T320 195 L320 220 L0 220Z" fill="#C3DAD3"/>
-</svg>
+  <!-- monstera leaf foreground -->
+  <g transform="translate(-14 270) rotate(-18)">
+    <path d="M60 110 C10 100 -6 50 18 18 C44 -8 104 0 118 40 C130 80 104 112 60 110Z" fill="#5E6E45"/>
+    <path d="M60 110 C66 80 68 46 58 12" stroke="#24413C" stroke-width="3" fill="none"/>
+    <g stroke="#94A377" stroke-width="6" stroke-linecap="round"><path d="M60 60 L22 48"/><path d="M62 84 L28 82"/><path d="M60 38 L30 20"/><path d="M62 58 L108 40"/><path d="M63 82 L110 74"/></g>
+  </g>
+  <!-- motivation meter card -->
+  <g transform="translate(364 214)">
+    <rect x="0" y="0" width="100" height="92" rx="14" fill="#F3ECDD" stroke="#24413C" stroke-width="3"/>
+    <text x="50" y="20" font-size="11" text-anchor="middle" fill="#24413C" font-family="Poppins, Arial, sans-serif" font-weight="600">MY DRIVE</text>
+    <path transform="translate(14 32) scale(1.3)" d="M0 0 c0-6 9-6 9 0 c0-6 9-6 9 0 c0 8-9 12-9 15 c0-3-9-7-9-15z" fill="#D6A233"/>
+    <polygon points="72,30 76,40 87,40 78,46 81,57 72,50 63,57 66,46 57,40 68,40" fill="#7FA0BC" stroke="#24413C" stroke-width="1.5"/>
+    <rect x="12" y="66" width="76" height="14" rx="7" fill="#C7C4BC"/>
+    <rect x="12" y="66" width="58" height="14" rx="7" fill="#94A377"/>
+  </g>
+</g>
+</svg></div>
+  
 </header>
 
 <nav class="toc" aria-label="Lesson sections">
@@ -216,40 +266,38 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
 
 <main>
 <section id="standards"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 1</span><h2>AVID Standards</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="27" cy="13" r="6" fill="#D6A233"/><path d="M4 32 L14 20 L20 26 L28 18 L36 28 L36 34 L4 34Z" fill="#94A377"/><path d="M10 34 C14 30 18 30 20 27 S24 22 27 21" stroke="#F3ECDD" stroke-width="2" fill="none" stroke-dasharray="1.5 3" stroke-linecap="round"/></svg></span><span class="step">Part 1</span><h2>AVID Standards</h2></div>
   <div class="grid2"><article class="card"><div class="code">AVI-7.SA.01.g · Student Agency · Student Empowerment</div><h3>Explore how individual motivators and self-monitoring of motivation impact academic performance.</h3><p>Knowing <i>why</i> you work hard, and checking how motivated you feel each day, helps you stay on track in every class.</p><p class="src">AVID Grade 7 Elective Standards (Student Agency domain)</p></article><article class="card"><div class="code">AVI-7.AP.04.f · Academic Preparedness · Organization</div><h3>Identify reasons for why progress is or isn't being made toward accomplishing goals.</h3><p>You'll track your SMART goal for a week, then figure out what's helping you and what's getting in the way.</p><p class="src">AVID Grade 7 Elective Standards (Academic Preparedness domain)</p></article></div>
 </div></section>
 
 <section id="targets"><div class="wrap stack">
-  <div class="sec-head" style="margin-bottom:0"><span class="step">Part 2</span><h2>Learning Targets</h2></div>
+  <div class="sec-head" style="margin-bottom:0"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="27" cy="13" r="6" fill="#D6A233"/><path d="M4 32 L14 20 L20 26 L28 18 L36 28 L36 34 L4 34Z" fill="#94A377"/><path d="M10 34 C14 30 18 30 20 27 S24 22 27 21" stroke="#F3ECDD" stroke-width="2" fill="none" stroke-dasharray="1.5 3" stroke-linecap="round"/></svg></span><span class="step">Part 2</span><h2>Learning Targets</h2></div>
   <div><div class="label">Learning Intention</div><p class="statement">We are learning to identify what motivates us and to monitor our own motivation so we keep making progress toward our goals.</p></div>
   <div><div class="label">Essential Question</div><p class="statement">What drives me to keep going, and how can I tell when I'm getting off track?</p></div>
   <div><div class="label">Success Criteria · check each one off when you can do it</div><ol class="sc"><li><input type="checkbox" id="sc1" aria-label="Success criterion 1"><label for="sc1"><b>I can</b> explain the difference between intrinsic and extrinsic motivation and give an example of each from my own life.</label></li><li><input type="checkbox" id="sc2" aria-label="Success criterion 2"><label for="sc2"><b>I can</b> use evidence from the video to explain why people need both kinds of motivation.</label></li><li><input type="checkbox" id="sc3" aria-label="Success criterion 3"><label for="sc3"><b>I can</b> track my motivation and progress on my SMART goal and explain why progress is or isn't being made.</label></li></ol></div>
 </div></section>
 
 <section id="scale"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 3</span><h2>What I'll Master: 1–5 Scale</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#24413C"><circle cx="20" cy="6" r="3.6"/></g><circle cx="32" cy="12" r="3.6" fill="#D6A233"/><circle cx="34" cy="25" r="3.6" fill="#7FA0BC"/><circle cx="26" cy="34" r="3.6" fill="#94A377"/><circle cx="14" cy="34" r="3.6" fill="#D6A233"/><circle cx="6" cy="25" r="3.6" fill="#7FA0BC"/><circle cx="8" cy="12" r="3.6" fill="#94A377"/><circle cx="20" cy="21" r="5" fill="none" stroke="#24413C" stroke-width="2"/></svg></span><span class="step">Part 3</span><h2>What I'll Master: 1–5 Scale</h2></div>
   <p class="lead">Tap where you are right now. Come back at the end of class and tap again to see how much you grew.</p>
   <div class="scale" role="group" aria-label="Self-rating scale"><button class="lvl" aria-pressed="false" data-l="1"><span class="n">1</span><span class="t">Beginning</span><span class="d">I can say what motivation means, with help.</span></button><button class="lvl" aria-pressed="false" data-l="2"><span class="n">2</span><span class="t">Developing</span><span class="d">I can tell the difference between intrinsic and extrinsic motivation.</span></button><button class="lvl" aria-pressed="false" data-l="3"><span class="n">3</span><span class="t">Approaching</span><span class="d">I can give my own examples of intrinsic and extrinsic motivators using the vocabulary words.</span></button><button class="lvl" aria-pressed="false" data-l="4"><span class="n">4</span><span class="t">Proficient</span><span class="d">I can use evidence from the video and my tracker to explain why my progress is or isn't happening.</span></button><button class="lvl" aria-pressed="false" data-l="5"><span class="n">5</span><span class="t">Mastery</span><span class="d">I can create a product that teaches others about motivation and make a plan to adjust my own goal.</span></button></div>
   <p class="scale-note" id="scaleNote">Start of class: not rated yet.</p>
 </div></section>
 
 <section id="vocab"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 4</span><h2>Vocabulary: Frayer Models</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35 C8 30 4 18 10 8 C16 4 28 5 32 12 C36 22 30 32 20 35Z" fill="#94A377"/><path d="M20 35 C20 26 19 16 16 8" stroke="#24413C" stroke-width="1.8" fill="none"/><path d="M19 22 L9 18 M19 28 L11 27 M18 15 L11 11 M19 20 L30 14 M20 27 L31 22" stroke="#F3ECDD" stroke-width="2" stroke-linecap="round"/></svg></span><span class="step">Part 4</span><h2>Vocabulary: Frayer Models</h2></div>
   <p class="lead">Each Frayer model has one square left blank, highlighted in gold. Fill it in with your own thinking. Tap <b>Shuffle blanks</b> to get a new challenge.</p>
   <div class="frayer-tools"><button class="btn" id="shuffle" type="button">Shuffle blanks</button></div>
   <div class="frayers" id="frayers"></div>
 </div></section>
 
 <section id="video"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 5</span><h2>Watch &amp; Take Cornell Notes</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 11c5-2 10-2 14 1v19c-4-3-9-3-14-1z" fill="#F3ECDD" stroke="#24413C" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 11c-5-2-10-2-14 1v19c4-3 9-3 14-1z" fill="#C3DAD3" stroke="#24413C" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span class="step">Part 5</span><h2>Watch &amp; Take Cornell Notes</h2></div>
   <p class="lead">Watch the video. Write the cue questions below in the left column of your Cornell Notes paper. Take notes on the right as you find the answers. Finish with a 2–3 sentence summary at the bottom.</p>
   <div class="video">
     <div>
-      <a class="vcard" href="https://www.youtube.com/watch?v=HLiasZwWTjA" target="_blank" rel="noopener">
-        <span class="play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#24413C"/></svg></span>
-        <span class="vt"><b>Extrinsic and Intrinsic Motivation</b><span>Sprouts · short animated video · opens YouTube</span></span>
-      </a>
+      <div class="vembed"><iframe src="https://www.youtube.com/embed/HLiasZwWTjA?rel=0&amp;modestbranding=1" title="Extrinsic and Intrinsic Motivation" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <p class="vfallback"><b>Extrinsic and Intrinsic Motivation</b> · Sprouts · short animated video · opens YouTube. Video not playing? <a href="https://www.youtube.com/watch?v=HLiasZwWTjA" target="_blank" rel="noopener">Open the video in a new tab</a>.</p>
       <div class="cornell" aria-label="Cornell Notes layout reminder">
         <div><b>Cues / Questions</b><br>Copy the 6 cues here</div>
         <div><b>Notes</b><br>Answers, details, examples from the video</div>
@@ -263,7 +311,7 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
   </div>
 </div></section>
 
-<section id="checkin"><div class="wrap"><div class="sec-head"><span class="step">Part 6</span><h2>Self-Monitoring: My Motivation Check-In</h2></div>
+<section id="checkin"><div class="wrap"><div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 11c5-2 10-2 14 1v19c-4-3-9-3-14-1z" fill="#F3ECDD" stroke="#24413C" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 11c-5-2-10-2-14 1v19c4-3 9-3 14-1z" fill="#C3DAD3" stroke="#24413C" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span class="step">Part 6</span><h2>Self-Monitoring: My Motivation Check-In</h2></div>
 <p class="lead">Self-monitoring means checking in on yourself <i>before</i> you fall behind. Use the SMART goal you wrote in our SMART Goals lesson. For the next <b>5 school days</b>, copy this tracker into your <b>Red Book</b> and fill in one row at the end of each day.</p>
 <div class="stack" style="gap:1rem">
   <div class="card">
@@ -293,7 +341,7 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
 </div></section>
 
 <section id="showcase"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 7</span><h2>Showcase Your Learning</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="27" cy="13" r="6" fill="#D6A233"/><path d="M4 32 L14 20 L20 26 L28 18 L36 28 L36 34 L4 34Z" fill="#94A377"/><path d="M10 34 C14 30 18 30 20 27 S24 22 27 21" stroke="#F3ECDD" stroke-width="2" fill="none" stroke-dasharray="1.5 3" stroke-linecap="round"/></svg></span><span class="step">Part 7</span><h2>Showcase Your Learning</h2></div>
   <p class="lead">Choose <b>one</b> format. Every product must (1) explain intrinsic vs. extrinsic motivation, (2) use at least 2 vocabulary words, (3) include one piece of evidence from the video, and (4) show <i>your</i> motivators and one self-monitoring strategy. Look at the examples for ideas, then make your own.</p>
   <div class="tabs" role="tablist" aria-label="Showcase options"><button class="tab" role="tab" aria-selected="true" aria-controls="p-poster" id="t-poster">Poster</button><button class="tab" role="tab" aria-selected="false" aria-controls="p-slides" id="t-slides">4-Slide Presentation</button><button class="tab" role="tab" aria-selected="false" aria-controls="p-memes" id="t-memes">2 Memes + Explanation</button><button class="tab" role="tab" aria-selected="false" aria-controls="p-comic" id="t-comic">4-Strip Comic</button></div>
 
@@ -330,7 +378,7 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
 </div></section>
 
 <section id="vids"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 8</span><h2>"My Why" Video Project: Google Vids</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35 C8 30 4 18 10 8 C16 4 28 5 32 12 C36 22 30 32 20 35Z" fill="#94A377"/><path d="M20 35 C20 26 19 16 16 8" stroke="#24413C" stroke-width="1.8" fill="none"/><path d="M19 22 L9 18 M19 28 L11 27 M18 15 L11 11 M19 20 L30 14 M20 27 L31 22" stroke="#F3ECDD" stroke-width="2" stroke-linecap="round"/></svg></span><span class="step">Part 8</span><h2>"My Why" Video Project: Google Vids</h2></div>
   <p class="lead">Make <b>one short video (30 seconds to 1 minute)</b> that shares what drives you and how your goal is really going. Use your Check-In tracker as evidence. Be honest. A video about a hard week and the change you'll make is just as strong as one about a perfect week.</p>
   <div class="grid2">
     <div class="card">
@@ -383,7 +431,7 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
 </div></section>
 
 <section id="assessment"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 9</span><h2>Post-Assessment</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="27" cy="13" r="6" fill="#D6A233"/><path d="M4 32 L14 20 L20 26 L28 18 L36 28 L36 34 L4 34Z" fill="#94A377"/><path d="M10 34 C14 30 18 30 20 27 S24 22 27 21" stroke="#F3ECDD" stroke-width="2" fill="none" stroke-dasharray="1.5 3" stroke-linecap="round"/></svg></span><span class="step">Part 9</span><h2>Post-Assessment</h2></div>
   <div id="lockBox" class="lock card">
     <h3>Locked until your teacher opens it</h3>
     <p class="lead" style="margin:0">Mrs. Anderson will give the password when it's time. 10 questions.</p>
@@ -405,7 +453,7 @@ footer b{font-family:var(--f-head);color:var(--ink);letter-spacing:.08em}
 </div></section>
 
 <section id="reflect" style="border-bottom:none"><div class="wrap">
-  <div class="sec-head"><span class="step">Part 10</span><h2>Reflection: Portrait of a Kahuku Graduate</h2></div>
+  <div class="sec-head"><span class="sec-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 11c5-2 10-2 14 1v19c-4-3-9-3-14-1z" fill="#F3ECDD" stroke="#24413C" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 11c-5-2-10-2-14 1v19c4-3 9-3 14-1z" fill="#C3DAD3" stroke="#24413C" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span class="step">Part 10</span><h2>Reflection: Portrait of a Kahuku Graduate</h2></div>
   <p class="lead">Our school mission is for every student to achieve the Portrait of a Kahuku Graduate. Answer both questions in complete sentences.</p>
   <div class="grid2 refl"><div class="card"><span class="glo">Complex Thinker</span><h3 style="margin-top:.6rem">Complex Thinkers use evidence to solve problems. Look at your Check-In tracker. Use evidence from it to explain one reason your progress is or isn't happening. Is that reason inside or outside your control? What will you change?</h3><label for="r1" class="label" style="margin-top:.6rem;display:block">My response</label><textarea id="r1"></textarea></div><div class="card"><span class="glo">Community Contributor</span><h3 style="margin-top:.6rem">Community Contributors support others. Who in your 'ohana, team, or class helps you stay motivated? How could <i>you</i> be an accountability partner who helps someone else reach their goal?</h3><label for="r2" class="label" style="margin-top:.6rem;display:block">My response</label><textarea id="r2"></textarea></div></div>
   <div class="card" style="margin-top:1rem"><p><b>Now go back to the <a href="#scale">1–5 Scale</a></b> and rate yourself again. Did you grow?</p></div>
@@ -453,7 +501,7 @@ document.getElementById('copyPlan').addEventListener('click',()=>{
   navigator.clipboard.writeText(txt).then(()=>{m.textContent='Copied. Paste it into a Google Doc to save it.'}).catch(()=>{m.textContent='Copy didn\'t work here. Select your text and copy it by hand.'});
 });
 
-const CIPHER={"s": "LAxCLH+V1z8qjB80JsBfvw==", "i": "Ho4gHElzQbJsyV39", "c": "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"};
+const CIPHER={"s": "pYuLmmf/ju2J0bjUtz49tw==", "i": "lGqg2HLR/r/cmZBR", "c": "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"};
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 let QUIZ=null;
 document.getElementById('unlockForm').addEventListener('submit',async e=>{
